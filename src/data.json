@@ -1,0 +1,72 @@
+[
+  {
+    "loanId": "LN1001",
+    "borrowerName": "Rahul Kumar",
+    "loanType": "Home Loan",
+    "loanAmount": 2500000,
+    "interestRate": 8.5,
+    "tenureMonths": 240,
+    "applicationDate": "2026-01-10",
+    "approvalDate": "2026-01-15",
+    "approvedBy": "Priya Sharma",
+    "status": "Approved",
+    "branch": "Bangalore",
+    "documents": ["PAN", "Aadhaar", "Salary Slip"]
+  },
+  {
+    "loanId": "LN1002",
+    "borrowerName": "Anjali Nair",
+    "loanType": "Personal Loan",
+    "loanAmount": 500000,
+    "interestRate": 12.5,
+    "tenureMonths": 36,
+    "applicationDate": "2026-01-12",
+    "approvalDate": "2026-12-21",
+    "approvedBy": null,
+    "status": "Pending",
+    "branch": "Kochi",
+    "documents": ["PAN", "Bank Statement"]
+  },
+  {
+    "loanId": "LN1003",
+    "borrowerName": "Arjun Das",
+    "loanType": "Vehicle Loan",
+    "loanAmount": 800000,
+    "interestRate": 9.2,
+    "tenureMonths": 60,
+    "applicationDate": "2026-01-14",
+    "approvalDate": "2026-01-18",
+    "approvedBy": "Amit Singh",
+    "status": "Approved",
+    "branch": "Chennai",
+    "documents": ["PAN", "Aadhaar"]
+  },
+  {
+    "loanId": "LN1004",
+    "borrowerName": "Sneha Patel",
+    "loanType": "Education Loan",
+    "loanAmount": 1200000,
+    "interestRate": 10.5,
+    "tenureMonths": 84,
+    "applicationDate": "2026-01-16",
+    "approvalDate": null,
+    "approvedBy": null,
+    "status": "Rejected",
+    "branch": "Mumbai",
+    "documents": ["PAN", "Admission Letter"]
+  },
+  {
+    "loanId": "LN1005",
+    "borrowerName": "Vivek Raj",
+    "loanType": "Business Loan",
+    "loanAmount": 3500000,
+    "interestRate": 11.8,
+    "tenureMonths": 120,
+    "applicationDate": "2026-01-20",
+    "approvalDate": "2026-01-25",
+    "approvedBy": "Neha Gupta",
+    "status": "Approved",
+    "branch": "Hyderabad",
+    "documents": ["PAN", "GST Certificate"]
+  }
+]

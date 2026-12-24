@@ -1,0 +1,207 @@
+.container {
+  padding: 25px;
+}
+
+.card {
+  background-color: white;
+  width: 200px;
+  padding: 20px;
+  margin: 25px 0;
+  border-radius: 10px;
+  border-left: 5px solid #2563eb;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+  color: #64748b;
+  font-size: 16px;
+}
+
+.card h2 {
+  font-size: 32px;
+  margin-top: 10px;
+  color: #172033;
+}
+
+.table-container {
+  width: 100%;
+  max-height: 400px;
+  overflow: auto;
+  background-color: white;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+}
+
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+th, td {
+  padding: 15px;
+  min-width: 160px;
+  text-align: left;
+  white-space: nowrap;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  background-color: #172033;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+tbody tr:hover {
+  background-color: #eff6ff;
+}  
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #172033;
+  color: white;
+  padding: 12px 15px;
+  position: sticky;
+  top: 0;
+  left: 0;
+  height: 60px;
+  box-sizing: border-box;
+  z-index: 3;
+}
+
+.table-header h3 {
+  margin: 0;
+}
+
+.excel-button {
+  background-color: #141715;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 1px;
+  cursor: pointer;
+  font-size: 8.8px;
+  margin-left: 10px;
+}
+
+
+.excel-button:hover {
+  background-color: #166534;
+}
+.form-container {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: white;
+    padding: 25px;
+    width: 350px;
+    max-width: 90vw;
+    box-sizing: border-box;
+    border-radius: 10px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+    z-index: 100;
+}
+
+.form-container h5 {
+    font-size: 20px;
+    margin: 0 0 20px;
+    color: #172033;
+}
+
+.form-container form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-container input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.form-container button {
+    padding: 10px;
+    background-color: #172033;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/* Scrollable popup */
+
+.form-container {
+    max-height: 85vh;
+    overflow-y: auto;
+    width: 400px;
+}
+
+.form-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.4);
+    z-index: 99;
+}
+
+/* Dropdown */
+
+.form-container select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+/* Documents */
+
+.document-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.document-options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Add button */
+
+.add-button {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.add-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Edit button */
+
+.edit-button {
+    background-color: #2563eb;
+    color: white;
+    padding: 6px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.edit-button:hover {
+    background-color: #1d4ed8;
+}
+
+/* Keep column headings below the toolbar */
+
+th {
+    top: 60px;
+}
