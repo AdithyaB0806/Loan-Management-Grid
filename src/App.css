@@ -2,15 +2,41 @@
   padding: 25px;
 }
 
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 25px;
+  margin: 25px 0;
+}
+
 .card {
   background-color: white;
-  width: 200px;
   padding: 20px;
-  margin: 25px 0;
   border-radius: 10px;
-  border-left: 5px solid #2563eb;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
+
+.card-total_loans {
+  border-left: 5px solid #2563eb;
+  cursor: pointer;
+}
+
+.card-approved_loans {
+  border-left: 5px solid #16a34a;
+  cursor: pointer;
+
+}
+
+.card-pending_loans {
+  border-left: 5px solid #facc15;
+  cursor: pointer;
+}
+
+.card-rejected_loans {
+  border-left: 5px solid #dc2626;
+  cursor: pointer;
+}
+
 
 .card h3 {
   color: #64748b;
@@ -59,7 +85,8 @@ tbody tr:hover {
 }  
 .table-header {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
+  gap: 15px;
   align-items: center;
   background-color: #172033;
   color: white;
@@ -74,6 +101,7 @@ tbody tr:hover {
 
 .table-header h3 {
   margin: 0;
+  white-space: nowrap;
 }
 
 .excel-button {
@@ -84,7 +112,7 @@ tbody tr:hover {
   border-radius: 1px;
   cursor: pointer;
   font-size: 8.8px;
-  margin-left: 10px;
+  margin-left: auto;
 }
 
 
@@ -204,4 +232,18 @@ tbody tr:hover {
 
 th {
     top: 60px;
+}
+
+.search-input {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  width: 250px;
+  font-size: 14px;
+  outline: none;
+  
+}
+
+.search-input:focus {
+  border-color: #2563eb;
 }

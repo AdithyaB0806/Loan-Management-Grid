@@ -1,4 +1,4 @@
-function Forms({ onAdd, onClose, editingLoan }) {
+function Forms({ onAdd, onClose, editingLoan,onDelete}) {
 
     const handleSubmit = (e) => {
 
@@ -173,6 +173,15 @@ function Forms({ onAdd, onClose, editingLoan }) {
                     <button type="button" onClick={onClose}>
                         Cancel
                     </button>
+                    {editingLoan && (
+  <button
+    type="button"
+    className="delete-button"
+    onClick={onDelete}
+  >
+    Delete Loan
+  </button>
+)}
 
                 </form>
 
