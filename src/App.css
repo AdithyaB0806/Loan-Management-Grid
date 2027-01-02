@@ -1,6 +1,10 @@
+/* Main Container */
+
 .container {
   padding: 25px;
 }
+
+/* Dashboard */
 
 .dashboard-cards {
   display: grid;
@@ -14,29 +18,29 @@
   padding: 20px;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
 }
 
 .card-total_loans {
   border-left: 5px solid #2563eb;
-  cursor: pointer;
 }
 
 .card-approved_loans {
   border-left: 5px solid #16a34a;
-  cursor: pointer;
-
 }
 
 .card-pending_loans {
   border-left: 5px solid #facc15;
-  cursor: pointer;
 }
 
 .card-rejected_loans {
   border-left: 5px solid #dc2626;
-  cursor: pointer;
 }
-
 
 .card h3 {
   color: #64748b;
@@ -49,14 +53,18 @@
   color: #172033;
 }
 
+/* Table Container */
+
 .table-container {
   width: 100%;
   max-height: 400px;
   overflow: auto;
   background-color: white;
-  border-radius: 10px;
+  border-radius: 10px 10px 0 0;
   border: 1px solid #ddd;
 }
+
+/* Table */
 
 table {
   width: 100%;
@@ -64,7 +72,8 @@ table {
   border-spacing: 0;
 }
 
-th, td {
+th,
+td {
   padding: 15px;
   min-width: 160px;
   text-align: left;
@@ -76,13 +85,16 @@ th {
   background-color: #172033;
   color: white;
   position: sticky;
-  top: 0;
+  top: 60px;
   z-index: 1;
 }
 
 tbody tr:hover {
   background-color: #eff6ff;
-}  
+}
+
+/* Table Header */
+
 .table-header {
   display: flex;
   justify-content: flex-start;
@@ -99,140 +111,30 @@ tbody tr:hover {
   z-index: 3;
 }
 
-.table-header h3 {
+.table-header h2 {
   margin: 0;
   white-space: nowrap;
 }
+
+/* Excel Button */
 
 .excel-button {
   background-color: #141715;
   color: white;
   border: none;
-  padding: 4px 8px;
-  border-radius: 1px;
+  padding: 8px 12px;
+  border-radius: 4px;
   cursor: pointer;
-  font-size: 8.8px;
+  font-size: 12px;
   margin-left: auto;
+  white-space: nowrap;
 }
-
 
 .excel-button:hover {
   background-color: #166534;
 }
-.form-container {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    background-color: white;
-    padding: 25px;
-    width: 350px;
-    max-width: 90vw;
-    box-sizing: border-box;
-    border-radius: 10px;
-    box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
-    z-index: 100;
-}
 
-.form-container h5 {
-    font-size: 20px;
-    margin: 0 0 20px;
-    color: #172033;
-}
-
-.form-container form {
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-}
-
-.form-container input {
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-}
-
-.form-container button {
-    padding: 10px;
-    background-color: #172033;
-    color: white;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-}
-/* Scrollable popup */
-
-.form-container {
-    max-height: 85vh;
-    overflow-y: auto;
-    width: 400px;
-}
-
-.form-overlay {
-    position: fixed;
-    inset: 0;
-    background-color: rgba(0, 0, 0, 0.4);
-    z-index: 99;
-}
-
-/* Dropdown */
-
-.form-container select {
-    padding: 10px;
-    border: 1px solid #ccc;
-    border-radius: 5px;
-}
-
-/* Documents */
-
-.document-options {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 10px;
-}
-
-.document-options label {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-}
-
-/* Add button */
-
-.add-button {
-    background-color: #2563eb;
-    color: white;
-    padding: 10px 18px;
-    border: none;
-    border-radius: 5px;
-    cursor: pointer;
-    margin-bottom: 15px;
-}
-
-.add-button:hover {
-    background-color: #1d4ed8;
-}
-
-/* Edit button */
-
-.edit-button {
-    background-color: #2563eb;
-    color: white;
-    padding: 6px 15px;
-    border: none;
-    border-radius: 4px;
-    cursor: pointer;
-}
-
-.edit-button:hover {
-    background-color: #1d4ed8;
-}
-
-/* Keep column headings below the toolbar */
-
-th {
-    top: 60px;
-}
+/* Search Bar */
 
 .search-input {
   padding: 8px 12px;
@@ -241,9 +143,816 @@ th {
   width: 250px;
   font-size: 14px;
   outline: none;
-  
 }
 
 .search-input:focus {
   border-color: #2563eb;
+}
+
+/* Add Button */
+
+.add-button {
+  background-color: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.add-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Edit Button */
+
+.edit-button {
+  background-color: #2563eb;
+  color: white;
+  padding: 6px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.edit-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Form Overlay */
+
+.form-overlay {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 99;
+}
+
+/* Form Container */
+
+.form-container {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: white;
+  padding: 25px;
+  width: 400px;
+  max-width: 90vw;
+  max-height: 85vh;
+  overflow-y: auto;
+  box-sizing: border-box;
+  border-radius: 10px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.25);
+  z-index: 100;
+}
+
+.form-container h5 {
+  font-size: 20px;
+  margin: 0 0 20px;
+  color: #172033;
+}
+
+.form-container form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-container input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-container select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-container button {
+  padding: 10px;
+  background-color: #172033;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Delete Button */
+
+.form-container .delete-button {
+  background-color: #dc2626;
+  color: white;
+}
+
+.form-container .delete-button:hover {
+  background-color: #b91c1c;
+}
+
+/* Documents */
+
+.document-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.document-options label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Pagination Container */
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 15px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-top: none;
+  border-radius: 0 0 10px 10px;
+}
+
+/* Rows Per Page */
+
+.rows-per-page {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.rows-per-page select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: white;
+}
+
+/* Record Information */
+
+.page-info {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* Pagination Buttons */
+
+.page-buttons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.page-buttons button {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  background-color: white;
+  color: #172033;
+  cursor: pointer;
+}
+
+.page-buttons button:hover:not(:disabled) {
+  background-color: #e2e8f0;
+}
+
+/* Selected Page */
+
+.page-buttons button.active-page,
+.page-buttons button.active-page:hover {
+  background-color: #172033;
+  color: white;
+}
+
+/* Disabled Buttons */
+
+.page-buttons button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+/* Sorting Button */
+
+.sort-button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #64748b;
+  font-size: 9px;
+  line-height: 9px;
+  padding: 2px;
+  margin-left: 8px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.sort-button:hover {
+  color: #cbd5e1;
+}
+
+/* Active Sorting Arrow */
+
+.sort-button .active-arrow {
+  color: white;
+}
+
+.editable-cell {
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.editable-cell:hover {
+  background-color: #eff6ff;
+}
+
+.readonly-cell {
+  cursor: default;
+}
+
+/* Inline editing container */
+
+.inline-edit-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Input and dropdown */
+
+.inline-edit-input {
+  width: 140px;
+  min-width: 100px;
+  padding: 8px;
+  border: 1px solid #2563eb;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.inline-edit-input:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 4px #93c5fd;
+}
+
+/* Save button */
+
+.save-cell-button {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+.save-cell-button:hover {
+  background-color: #15803d;
+}
+
+/* Cancel button */
+
+.cancel-cell-button {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+.cancel-cell-button:hover {
+  background-color: #b91c1c;
+}
+.cell-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.pencil-button {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 2px 5px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+/* Show pencil when hovering over the cell */
+.editable-cell:hover .pencil-button,
+.editable-cell:focus-within .pencil-button {
+  opacity: 1;
+}
+
+/* Hover over the pencil itself */
+.pencil-button:hover {
+  color: #2563eb;
+  background-color: #dbeafe;
+  border-radius: 4px;
+}
+/* ==================================
+   TOTAL LOANS SPECIAL VIEW BUTTON
+   ================================== */
+
+.card-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.card-heading h3 {
+  margin: 0;
+}
+
+.special-view-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: transparent;
+  color: #475569;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 7px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.special-view-button:hover {
+  background-color: #dbeafe;
+  color: #2563eb;
+  border-color: #2563eb;
+}
+
+
+/* ==================================
+   GRID TOOLBAR
+   ================================== */
+
+.grid-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.grid-toolbar .add-button {
+  margin: 0;
+}
+
+
+/* ==================================
+   TABLE AND TREE VIEW BUTTONS
+   ================================== */
+
+.view-switch {
+  display: flex;
+  gap: 5px;
+  padding: 4px;
+  background-color: #e2e8f0;
+  border-radius: 7px;
+}
+
+.view-switch button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  background-color: transparent;
+  color: #475569;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.view-switch button:hover {
+  background-color: #cbd5e1;
+}
+
+.view-switch .active-view {
+  background-color: #172033;
+  color: white;
+}
+
+.view-switch .active-view:hover {
+  background-color: #24334d;
+}
+
+
+/* ==================================
+   SORTING BUTTON
+   ================================== */
+
+.sort-button {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 9px;
+  line-height: 9px;
+  padding: 2px;
+  margin-left: 8px;
+  vertical-align: middle;
+  cursor: pointer;
+}
+
+.sort-button:hover {
+  color: #cbd5e1;
+}
+
+.sort-button .active-arrow {
+  color: white;
+}
+
+
+/* ==================================
+   INLINE EDITING
+   ================================== */
+
+.cell-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.editable-cell {
+  cursor: default;
+  transition: background-color 0.2s;
+}
+
+.editable-cell:hover {
+  background-color: #eff6ff;
+}
+
+.readonly-cell {
+  cursor: default;
+}
+
+.pencil-button {
+  background: transparent;
+  border: none;
+  color: #64748b;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 2px 5px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.editable-cell:hover .pencil-button,
+.editable-cell:focus-within .pencil-button {
+  opacity: 1;
+}
+
+.pencil-button:hover {
+  color: #2563eb;
+  background-color: #dbeafe;
+  border-radius: 4px;
+}
+
+.inline-edit-container {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.inline-edit-input {
+  width: 140px;
+  min-width: 100px;
+  padding: 8px;
+  border: 1px solid #2563eb;
+  border-radius: 5px;
+  outline: none;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.inline-edit-input:focus {
+  box-shadow: 0 0 4px #93c5fd;
+}
+
+.save-cell-button {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+.save-cell-button:hover {
+  background-color: #15803d;
+}
+
+.cancel-cell-button {
+  background-color: #dc2626;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 7px 10px;
+  cursor: pointer;
+}
+
+.cancel-cell-button:hover {
+  background-color: #b91c1c;
+}
+
+@media (hover: none) {
+  .pencil-button {
+    opacity: 1;
+  }
+}
+
+
+/* ==================================
+   TREE DISPLAY
+   ================================== */
+
+.tree-container {
+  padding: 20px;
+  min-height: 250px;
+  background-color: white;
+  color: #172033;
+}
+
+.tree-container h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+.tree-container summary {
+  cursor: pointer;
+  padding: 12px;
+  font-size: 15px;
+  user-select: none;
+}
+
+.tree-root {
+  font-size: 17px;
+  font-weight: 600;
+  background-color: #e2e8f0;
+  border-radius: 5px;
+}
+
+.tree-branch {
+  margin-left: 20px;
+  padding-left: 15px;
+  border-left: 1px solid #cbd5e1;
+}
+
+.tree-status {
+  color: #1e40af;
+  font-weight: 600;
+}
+
+.tree-type {
+  color: #475569;
+  font-weight: 500;
+}
+
+.tree-loan {
+  margin: 8px 0;
+  border-radius: 5px;
+  background-color: #f8fafc;
+}
+
+.tree-loan:hover {
+  background-color: #eff6ff;
+}
+
+.tree-loan-details {
+  padding: 15px 25px;
+}
+
+.tree-field {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 15px;
+  padding: 7px 0;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.tree-field strong {
+  min-width: 150px;
+  color: #475569;
+  font-size: 14px;
+}
+
+.tree-field span {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+.tree-loan-details .edit-button {
+  margin-top: 15px;
+}
+
+
+/* ==================================
+   SPECIAL VIEW WINDOW
+   ================================== */
+
+.special-page {
+  padding: 30px;
+  min-height: 100vh;
+  background-color: #f1f5f9;
+  color: #172033;
+  box-sizing: border-box;
+}
+
+.special-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.special-header h1 {
+  margin: 0;
+}
+
+.special-header p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.close-view-button {
+  background-color: #475569;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.close-view-button:hover {
+  background-color: #334155;
+}
+
+
+/* Special View Search */
+
+.special-search {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.special-search input {
+  width: 300px;
+  max-width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.special-search input:focus {
+  border-color: #2563eb;
+}
+
+.special-search span {
+  color: #64748b;
+  font-size: 14px;
+}
+
+
+/* Expandable Loan Cards */
+
+.special-loans {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.special-details {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.special-loan-summary {
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+  padding: 5px;
+}
+
+.special-loan-summary .loan-status {
+  float: right;
+}
+
+.special-details-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+  clear: both;
+}
+
+.detail-item {
+  padding: 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  background-color: #f8fafc;
+  overflow-wrap: anywhere;
+}
+
+.detail-item label {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+
+.detail-item p {
+  margin-top: 8px;
+  margin-bottom: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #172033;
+}
+
+.special-details .edit-button {
+  margin-top: 20px;
+}
+
+.special-empty {
+  text-align: center;
+  color: #64748b;
+  padding: 30px;
+}
+
+
+/* ==================================
+   LOAN STATUS COLORS
+   ================================== */
+
+.loan-status {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 13px;
+  font-weight: 600;
+  background-color: #e2e8f0;
+  color: #475569;
+}
+
+.loan-status.approved {
+  background-color: #dcfce7;
+  color: #15803d;
+}
+
+.loan-status.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.loan-status.rejected {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+
+/* Return to Grid */
+
+.back-grid-link {
+  display: inline-block;
+  margin-top: 25px;
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.back-grid-link:hover {
+  text-decoration: underline;
 }
